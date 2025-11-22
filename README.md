@@ -1,48 +1,56 @@
-###
-<h1 align="center">
-    Hi 👋, I'm JI,XIAOYONG
-    <img src="https://img.shields.io/github/followers/jixiaoyong?style=social" />
+<h1 align="center"> Hi 👋, I'm JI,XIAOYONG <img
+    src="https://img.shields.io/github/followers/jixiaoyong?style=social" />
 </h1>
-<h3 align="center">A developer. <br />A man who loves the world.</h3>
+
+<h3 align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=A+Developer.;A+man+who+loves+the+world.;"
+      alt="A developer. A man who loves the world." />
+  </a>
+</h3>
 
 <p align="center">
-    <img src="http://github-readme-streak-stats.herokuapp.com?user=jixiaoyong&hide_border=true&date_format=%5BY.%5Dn.j"
-        alt="jixiaoyong" />
+  <a href="mailto:jixiaoyong1995@gmail.com">
+    <img
+      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Gmail" />
+  </a>
+  <a href="https://jixiaoyong.github.io/">
+    <img
+      src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=jixiaoyong.github.io&logoColor=white"
+      alt="jixiaoyong.github.io" />
+  </a>
+  <a href="https://leetcode.com/jixiaoyong/">
+    <img
+      src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black"
+      alt="LeetCode" />
+  </a>
 </p>
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0" frame="void" rules="none"
-    style="border-collapse: collapse" bordercolor="#000000">
-    <tr>
-        <td align="center">
-            <img align="left"
-                src="https://github-readme-stats.vercel.app/api?username=jixiaoyong&show_icons=true&theme=default&hide=issues,contribs" />
-        </td>
-        <td align="center">
-            <img align="left"
-                src="https://github-readme-stats.vercel.app/api/top-langs/?username=jixiaoyong&hide=javascript,html,css,python&layout=compact" />
-        </td>
-    </tr>
-</table>
+<br />
 
-<h3 align="left">Keep touch with me:</h3>
-<p align="left">
-    <a href="mailto:jixiaoyong1995@gmail.com" target="_blank" rel="noopener noreferrer"><img
-            src="https://img.shields.io/badge/gamil-jixiaoyong1995-31aa52?logo=Gmail" /></a>
-    <a href="https://jixiaoyong.github.io/" target="_blank" rel="noopener noreferrer"><img
-            src="https://badgen.net/badge/%F0%9F%8C%90/jixiaoyong.github.io/cyan" /></a>
-    <a href="https://leetcode.com/jixiaoyong/" target="_blank" rel="noopener noreferrer"><img
-            src="https://img.shields.io/badge/LeetCode-jixiaoyong-ffa725?logo=LeetCode" /></a>
-    <img src="https://komarev.com/ghpvc/?username=jixiaoyong&label=Profile%20views&color=0e75b6&style=flat"
-        alt="jixiaoyong" />
+<h3 align="center">🛠 Tech Stack</h3>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img
+      src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,git,androidstudio,idea,vscode,vim&theme=light" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+<br />
 
-<p>
-    <img src="https://s3.bmp.ovh/imgs/2022/04/23/145404445e75d358.webp" alt="flutter" width="auto"
-        height="75" />&nbsp<img src="https://s3.bmp.ovh/imgs/2022/04/23/97ce58509314acd3.webp" alt="android"
-        width="auto" height="70" />&nbsp<img src="https://s3.bmp.ovh/imgs/2022/04/23/d26f3568e7f51be1.webp" alt="dart"
-        width="auto" height="75" />&nbsp<img src="https://s3.bmp.ovh/imgs/2022/04/23/00f2c6fdf1695763.webp" alt="java"
-        width="auto" height="75" />&nbsp<img src="https://s3.bmp.ovh/imgs/2022/04/23/5f6b77b74970f139.webp" alt="kotlin"
-        width="auto" height="75" />
+<div align="center">     <img
+    src="http://github-readme-streak-stats.herokuapp.com?user=jixiaoyong&theme=transparent&hide_border=true&date_format=%5BY.%5Dn.j"
+    alt="Streak" />   <br /><br />   <img
+    src="https://github-readme-stats.vercel.app/api?username=jixiaoyong&show_icons=true&theme=transparent&hide_border=true&count_private=true"
+    height="180" alt="Stats" />   <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jixiaoyong&layout=compact&theme=transparent&hide_border=true&hide=html,css"
+    height="180" alt="Langs" />
+</div>
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=jixiaoyong&label=Profile%20views&color=0e75b6&style=flat-square"
+    alt="jixiaoyong" />
 </p>
