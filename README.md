@@ -40,14 +40,7 @@
 
 <br />
 
-<div align="center">     <img
-    src="http://github-readme-streak-stats.herokuapp.com?user=jixiaoyong&theme=transparent&hide_border=true&date_format=%5BY.%5Dn.j"
-    alt="Streak" />   <br /><br />   <img
-    src="https://github-readme-stats.vercel.app/api?username=jixiaoyong&show_icons=true&theme=transparent&hide_border=true&count_private=true"
-    height="180" alt="Stats" />   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jixiaoyong&layout=compact&theme=transparent&hide_border=true&hide=html,css"
-    height="180" alt="Langs" />
-</div>
+
 
 <p align="center">
   <img
